@@ -13,7 +13,7 @@
       Services I offer to my clients/employers
     </p>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full cursor-default">
       <div
         v-for="service in services"
         :key="service.id"
