@@ -14,7 +14,7 @@
       </div>
       <ul class="flex gap-4">
         <a
-          href="https://www.linkedin.com/in/emann-b66a0b343"
+          href="www.linkedin.com/in/ifeoluwa-olajubaje-435547407"
           target="_blank"
           class="transition-all ease-in hover:text-accent hover:scale-110"
           ><i class="pi pi-linkedin"></i

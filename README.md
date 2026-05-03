@@ -27,7 +27,7 @@ I’m a **Frontend Developer** and **Computer Science student** passionate about
 ---
 
 ## 📫 Connect with Me
-- 💼 [LinkedIn](https://www.linkedin.com/in/emann-b66a0b343)  
+- 💼 [LinkedIn](www.linkedin.com/in/ifeoluwa-olajubaje-435547407)  
 - 🌍 [Portfolio Website](emanncode.vercel.app)  
 - 📧 Email: olajubajeifeoluwa93@gmail.com 
 

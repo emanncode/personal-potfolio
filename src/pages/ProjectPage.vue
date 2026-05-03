@@ -319,6 +319,7 @@ const projects = [
     title: "Uniflow",
     url: new URL("@/assets/uniflow.png", import.meta.url).href,
     description: `Uniflow is a modern full-stack platform combining mobile-first and web administration capabilities. Built with TypeScript (92.3%), it features a native mobile app powered by React Native & Expo, and a sophisticated admin web panel built with Next.js and Supabase. Uniflow demonstrates best practices in cross-platform development with seamless real-time synchronization, smooth animations, and responsive design across iOS, Android, and web platforms.`,
+    link: "https://uniflow-ebon.vercel.app/",
     githubLink: "https://github.com/Emann-Code-01/uniflow",
     stack:
       "React, Next.js, React Native, Expo, TypeScript, Tailwind CSS, Supabase, Framer Motion",

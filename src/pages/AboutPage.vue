@@ -16,9 +16,9 @@
         <p class="leading-[150%] tracking-[0.48px] lg:w-[90%] mb-5">
           As a passionate frontend developer, I specialize in creating
           exceptional web experiences that combine clean code with beautiful
-          user interfaces. With expertise in Vue.js, TailwindCSS, and modern
-          frontend technologies, I transform design concepts into responsive,
-          performant, and user-friendly applications.
+          user interfaces. With expertise in ReactJs, Vue.js, TailwindCSS, and
+          modern frontend technologies, I transform design concepts into
+          responsive, performant, and user-friendly applications.
           <br />
           <br />
           I have a strong foundation in JavaScript and modern web development
@@ -65,7 +65,7 @@
           <hr class="opacity-30 w-[50px] hidden sm:block" />
           <ul class="hidden gap-4 sm:flex">
             <a
-              href="https://www.linkedin.com/in/emann-b66a0b343"
+              href="www.linkedin.com/in/ifeoluwa-olajubaje-435547407"
               target="_blank"
               class="transition-all ease-in hover:text-accent hover:scale-110"
               ><i class="pi pi-linkedin"></i
