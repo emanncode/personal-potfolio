@@ -14,20 +14,24 @@
           I'm Ifeoluwa Olajubaje Emmanuel
         </h3>
         <p class="leading-[150%] tracking-[0.48px] lg:w-[90%] mb-5">
-          As a passionate frontend developer, I specialize in creating
-          exceptional web experiences that combine clean code with beautiful
-          user interfaces. With expertise in ReactJs, Vue.js, TailwindCSS, and
-          modern frontend technologies, I transform design concepts into
-          responsive, performant, and user-friendly applications.
-          <br />
-          <br />
-          I have a strong foundation in JavaScript and modern web development
-          practices, allowing me to build scalable and maintainable
-          applications. My approach combines technical excellence with an eye
-          for detail, ensuring that every project not only functions flawlessly
-          but also provides an engaging user experience. I’m particularly
-          skilled in component-based architecture, state management, and
-          optimizing web performance.
+          I'm Ifeoluwa Olajubaje Emmanuel, a passionate Frontend & Mobile
+          Engineer with over 3 years of experience crafting high-quality,
+          scalable web and mobile applications. I specialize in building
+          exceptional digital experiences using modern technologies such as
+          <strong
+            >React, Next.js, TypeScript, React Native (Expo), Flutter, Vue.js,
+            and Tailwind CSS</strong
+          >. My expertise spans from creating pixel-perfect, animated web
+          interfaces to developing production-ready cross-platform mobile
+          applications. Notable projects include <strong>Uniflow</strong> — a
+          full cross-platform solution with Next.js web admin and React Native
+          mobile app — and <strong>Macrozone</strong>, a React Native
+          mobile application. I'm highly skilled in component architecture,
+          state management, performance optimization, animations (Framer Motion), 
+          and real-time features with Supabase. Currently based in
+          Lagos, Nigeria, I'm actively seeking new opportunities in Frontend
+          (React/Next.js) and Mobile (React Native/Flutter) engineering — both
+          remote (USD-paying) and Lagos hybrid roles.
         </p>
         <div class="flex gap-3 mb-10 opacity-50">
           <div class="flex">
@@ -65,7 +69,7 @@
           <hr class="opacity-30 w-[50px] hidden sm:block" />
           <ul class="hidden gap-4 sm:flex">
             <a
-              href="www.linkedin.com/in/ifeoluwa-olajubaje-435547407"
+              href="https://linkedin.com/in/ifeoluwa-olajubaje-435547407"
               target="_blank"
               class="transition-all ease-in hover:text-accent hover:scale-110"
               ><i class="pi pi-linkedin"></i
@@ -84,7 +88,6 @@
             ></a>
             <a
               href="mailto:olajubajeifeoluwa93@gmail.com"
-              target="_blank"
               class="transition-all ease-in hover:text-accent hover:scale-110"
               ><i class="pi pi-envelope"></i
             ></a>

@@ -14,7 +14,7 @@
       </div>
       <ul class="flex gap-4">
         <a
-          href="www.linkedin.com/in/ifeoluwa-olajubaje-435547407"
+          href="https://linkedin.com/in/ifeoluwa-olajubaje-435547407"
           target="_blank"
           class="transition-all ease-in hover:text-accent hover:scale-110"
           ><i class="pi pi-linkedin"></i
@@ -33,7 +33,6 @@
         ></a>
         <a
           href="mailto:olajubajeifeoluwa93@gmail.com"
-          target="_blank"
           class="transition-all ease-in hover:text-accent hover:scale-110"
           ><i class="pi pi-envelope"></i
         ></a>
@@ -42,8 +41,6 @@
   </section>
 </template>
 
-<script setup>
-import DarkMode from "./DarkMode.vue";
-</script>
+<script setup></script>
 
 <style scoped></style>

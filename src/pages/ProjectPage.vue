@@ -252,85 +252,87 @@ const projects = [
     title: "Light & Dark Mode Navbar",
     url: new URL("@/assets/NavBar Design.png", import.meta.url).href,
     description:
-      "Navigation bar with light and dark mode support, allowing users to switch themes seamlessly for a better browsing experience.",
+      "A responsive navigation bar with seamless light and dark mode switching. Built with clean architecture and smooth transitions to enhance user experience across different themes.",
     link: "https://github.com/Emann-Code-01/nav-bar-design.git",
-    stack: "HTML, CSS, VanillaJS.",
+    stack: "HTML, CSS, Vanilla JavaScript",
   },
   {
     id: 2,
-    title: "Portfolio",
+    title: "Personal Portfolio",
     url: new URL("@/assets/potfolio.png", import.meta.url).href,
     description:
-      "This is my personal portfolio website where I showcase my journey as a frontend developer. It highlights my featured projects, including interactive UI components like a responsive navbar with light and dark mode, and an advanced image gallery with filters and dual viewing modes. The site is fully responsive, designed to work across devices, and serves as both a professional showcase of my skills and a personal space to share my growth in web development.",
+      "My current portfolio website featuring an interactive project showcase with live demos. Built with modern frontend practices, fully responsive design, and smooth animations.",
     link: "https://emanncode.vercel.app",
     githubLink: "https://github.com/Emann-Code-01/personal-potfolio.git",
-    stack: "VueJS, TailwindCSS.",
+    stack: "Vue.js, Tailwind CSS",
   },
   {
     id: 3,
     title: "Ultimate Image Gallery",
     url: new URL("@/assets/image-gallery.png", import.meta.url).href,
     description:
-      "An advanced image gallery with search, filters, and dual viewing modes (grid and slideshow) for a smooth and interactive browsing experience.",
+      "Advanced image gallery with real-time search, category filters, and dual viewing modes (grid + slideshow). Demonstrates strong JavaScript logic and smooth user interactions.",
     link: "https://github.com/Emann-Code-01/Image-Gallery.git",
-    stack: "HTML, CSS, VanillaJS.",
+    stack: "HTML, CSS, Vanilla JavaScript",
   },
   {
     id: 4,
-    title: "FilmRitz – Netflix-Inspired Movie Explorer",
+    title: "FilmRitz - Movie Discovery Platform",
     url: new URL("@/assets/FilmritzImage.png", import.meta.url).href,
     description:
-      "FilmRitz is a lightweight, movie discovery app built with Vue.js and Tailwind CSS. It uses The Movie Database (TMDB) API to surface trending movies, details, and images so users can browse and discover films with a modern UI.",
+      "A sleek Netflix-inspired movie exploration app that fetches trending movies, details, and posters from TMDB API. Features modern UI, smooth navigation, and responsive design.",
     link: "https://filmritz.vercel.app/ng/",
     githubLink: "https://github.com/Emann-Code-01/movie-explorer.git",
-    stack: "VueJs, TailwindCSS, Typescript.",
-    API: "TMDB API",
+    stack: "Vue.js, TypeScript, Tailwind CSS, TMDB API",
   },
   {
     id: 5,
-    title: "A food delivery app mobile screen",
+    title: "Food Delivery App Landing Screen",
     url: new URL("@/assets/ASS1.png", import.meta.url).href,
     description:
-      "A mobile screen page that tells users a little benefit from using their food delivery app",
+      "Modern mobile-first landing screen for a food delivery app showcasing key benefits and user value proposition. Designed with attention to typography, spacing, and visual hierarchy.",
     link: "https://www.figma.com/design/O8mZRk9aXGkeU3tKCBNb0V/ASS1?node-id=0-1&t=CZoc8hg4kIKm6ZbH-1",
     designTool: "Figma",
+    stack: "UI/UX Design",
   },
   {
     id: 6,
-    title: "EmannCode Image Galley",
+    title: "EmannCode Image Gallery",
     url: new URL("@/assets/Galley.png", import.meta.url).href,
     description:
-      "Browse through for stunning, appealing images made by IfeOluwa Olajubaje(EmannCode)",
+      "Feature-rich image gallery application built with React. Includes search functionality, clean UI, and smooth interactions. Demonstrates solid React and TypeScript skills.",
     link: "https://github.com/Emann-Code-01/image-gallery-react.git",
-    stack: "ReactJS, TailwindCSS, Typescript",
+    stack: "React.js, TypeScript, Tailwind CSS",
   },
   {
     id: 7,
     title: "Mariam Bhadmus Portfolio",
     url: new URL("@/assets/mariam.png", import.meta.url).href,
-    description: `A modern, interactive portfolio website showcasing professional work with smooth animations, responsive design, and immersive 3D visual effects. Built with React 19, TypeScript, and Vite, featuring advanced animations via Framer Motion and GSAP, 3D graphics with Three.js, and a fully responsive design with Material-UI components. The portfolio includes interactive page transitions, custom cursor effects, and is deployed on Vercel for optimal performance.`,
+    description:
+      "High-end interactive portfolio website with advanced animations, 3D effects, and smooth page transitions. Built using modern React ecosystem and performance optimization techniques.",
     link: "https://mariam-potfolio.vercel.app/",
     githubLink: "https://github.com/Emann-Code-01/mariam-potfolio",
-    stack:
-      "React 19, TypeScript, Vite, Tailwind CSS, Material-UI, Framer Motion, GSAP, Three.js, React Router, Emotion",
+    stack: "React 19, TypeScript, Tailwind CSS, Framer Motion, GSAP, Three.js",
   },
   {
     id: 8,
     title: "Uniflow",
     url: new URL("@/assets/uniflow.png", import.meta.url).href,
-    description: `Uniflow is a modern full-stack platform combining mobile-first and web administration capabilities. Built with TypeScript (92.3%), it features a native mobile app powered by React Native & Expo, and a sophisticated admin web panel built with Next.js and Supabase. Uniflow demonstrates best practices in cross-platform development with seamless real-time synchronization, smooth animations, and responsive design across iOS, Android, and web platforms.`,
+    description:
+      "Full-stack cross-platform platform featuring a React Native mobile app and Next.js web admin panel. Includes real-time synchronization, authentication, and smooth animations across devices.",
     link: "https://uniflow-ebon.vercel.app/",
     githubLink: "https://github.com/Emann-Code-01/uniflow",
     stack:
-      "React, Next.js, React Native, Expo, TypeScript, Tailwind CSS, Supabase, Framer Motion",
+      "Next.js, React Native, Expo, TypeScript, Tailwind CSS, Supabase, Framer Motion",
   },
   {
     id: 9,
     title: "Macrozone",
     url: new URL("@/assets/macrozone.png", import.meta.url).href,
-    description: `MacroZone is a modern, cross-platform mobile application built with Expo and React Native. It delivers a seamless user experience across iOS, Android, and web platforms with type-safe TypeScript development, featuring file-based routing for efficient navigation and a robust development workflow. The app incorporates smooth animations and responsive design, ensuring optimal performance and user engagement on all devices.`,
+    description:
+      "Cross-platform mobile application built with React Native and Expo. Features TypeScript best practices, smooth animations, responsive design, and excellent user experience across iOS, Android, and web.",
     githubLink: "https://github.com/Emann-Code-01/macrozone",
-    stack: "TypeScript, JavaScript, React Native, Expo, Node.js",
+    stack: "React Native, Expo, TypeScript",
   },
 ];
 
@@ -358,7 +360,7 @@ function cancelCircle() {
 }
 
 function iframeLoaded() {
-  isLoading.value = false; // stop loading when iframe is ready
+  isLoading.value = false;
 }
 
 const isGithubLink = computed(() => {
