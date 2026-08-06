@@ -3,6 +3,7 @@
     <Navbar />
     <router-view />
     <Footer />
+    <PortfolioModal />
   </div>
 </template>
 
@@ -10,6 +11,8 @@
 import Navbar from "./components/Navbar.vue";
 import { RouterView } from "vue-router";
 import Footer from "./components/Footer.vue";
+import PortfolioModal from "./components/PortfolioModal.vue";
 </script>
 
 <style></style>
+
