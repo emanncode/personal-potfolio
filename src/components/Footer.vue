@@ -12,7 +12,31 @@
           Ifeoluwa E. <span class="text-accent">EmannCode</span>
         </p>
       </div>
-      <ul class="flex gap-4">
+
+      <!-- Visit Latest Portfolio Button -->
+      <a
+        href="https://emann-potfolio.vercel.app"
+        target="_blank"
+        class="latest-portfolio-btn px-5 py-2.5 rounded-[100px] bg-accent text-white tracking-[0.42px] text-xs sm:text-sm font-[Montserrat-Bold] flex items-center gap-2 hover:scale-105 active:scale-95 shadow-md shadow-accent/20"
+      >
+        <span>Explore Latest Portfolio</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="w-4 h-4"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          stroke-width="2.5"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M14 5l7 7m0 0l-7 7m7-7H3"
+          />
+        </svg>
+      </a>
+
+      <ul class="flex gap-5">
         <a
           href="https://linkedin.com/in/ifeoluwa-olajubaje-435547407"
           target="_blank"
@@ -43,4 +67,9 @@
 
 <script setup></script>
 
-<style scoped></style>
+<style scoped>
+.latest-portfolio-btn {
+  /* Override global transition rule to prevent text/color fading, and only animate the scale transform */
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+</style>
