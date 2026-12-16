@@ -1,36 +1,20 @@
-# 👋 Hi, I'm Ifeoluwa Olajubaje Emmanuel aka EmannCode
+# Earlier EmannCode Portfolio
 
-Welcome to my portfolio repository!  
-I’m a **Frontend Developer** and **Computer Science student** passionate about crafting sleek, functional, and user-friendly web experiences.  
+This repository contains an earlier iteration of my personal portfolio, built with Vue, Vite, and Tailwind CSS. It is kept as a record of previous frontend work and is not the source for my current portfolio.
 
----
+## Current profile
 
-## 🚀 About Me
-- 🎨 Frontend-focused with skills in **Vue.js**, **React.js**, **Tailwind CSS**, and **JavaScript/TypeScript**.  
-- 🔧 Currently exploring **React.js** and pushing my UI/UX skills.  
-- 💡 Big believer in clean code, minimal design, and scalable solutions.  
-- 📚 Always learning, building, and sharing.  
+- **Portfolio:** https://emanncode.work
+- **GitHub:** https://github.com/emanncode
+- **X:** https://x.com/emanncode
+- **LinkedIn:** https://www.linkedin.com/in/emmanuel-olajubaje-86178a42a/
+- **Email:** olajubajeifeoluwa93@gmail.com
 
----
+## Earlier technology stack
 
-## 🛠️ Tech Stack
-- **Languages:** JavaScript, TypeScript, HTML5, CSS3  
-- **Frameworks/Libraries:** Vue.js, React.js, TailwindCSS, Node.js  
-- **Tools:** Git, GitHub, Figma, Vite, VS Code  
+- Vue.js
+- JavaScript and TypeScript
+- Tailwind CSS
+- Vite
 
----
-
-## 📂 Featured Projects
-- **🌐 [Ultimate Image Gallery]** – Advanced gallery with filters, search, dual views (grid/slideshow).  
-- **💼 [Portfolio Site](emanncode.vercel.app)** – My personal website showcasing skills, projects, and growth.  
-
----
-
-## 📫 Connect with Me
-- 💼 [LinkedIn](www.linkedin.com/in/ifeoluwa-olajubaje-435547407)  
-- 🌍 [Portfolio Website](emanncode.vercel.app)  
-- 📧 Email: olajubajeifeoluwa93@gmail.com 
-
----
-
-✨ _“Code is poetry. Design is the rhythm.”_
+For current projects and an accurate summary of my work, use the portfolio and GitHub profile linked above.
